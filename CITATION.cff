@@ -7,6 +7,7 @@ authors:
     website: "https://mirrinote.com"
 date-released: 2026-12-15
 version: "2026.12"
+doi: 10.5281/zenodo.25232150
 url: "https://mirrinote.com"
 repository: "https://github.com/zeroclicklabgeo/mirrinote-data"
 license: CC-BY-4.0

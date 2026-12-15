@@ -1,5 +1,7 @@
 # Mirrinote Data: Korean functional cosmetics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25232150.svg)](https://doi.org/10.5281/zenodo.25232150)
+
 Open datasets on Korean **functional cosmetics** (기능성화장품), aggregated by
 [Mirrinote](https://mirrinote.com) from public records of Korea's
 **Ministry of Food and Drug Safety (MFDS, 식품의약품안전처)**.
@@ -53,7 +55,7 @@ One report can carry several claims, so claim columns do not add up to `reports`
 
 Mirrinote's aggregation is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit both sources:
 
-> Mirrinote analysis of MFDS functional-cosmetic report records (data collected 2026-12-01). https://mirrinote.com
+> Mirrinote (2026). Mirrinote Data: Korean functional cosmetics (v2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25232150
 
 See [`CITATION.cff`](CITATION.cff) for citation metadata.
 
