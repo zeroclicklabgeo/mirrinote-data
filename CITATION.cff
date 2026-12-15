@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Mirrinote Data: Korean functional cosmetics"
+type: dataset
+authors:
+  - name: "Mirrinote"
+    website: "https://mirrinote.com"
+date-released: 2026-12-15
+version: "2026.12"
+url: "https://mirrinote.com"
+repository: "https://github.com/zeroclicklabgeo/mirrinote-data"
+license: CC-BY-4.0
+abstract: >-
+  Aggregated open data on Korean functional cosmetics from the Ministry of Food
+  and Drug Safety (MFDS) functional-cosmetic report records (198,832 records,
+  collected 2026-12-01): reports and registered claims by year, sunscreen SPF/PA
+  reports, and yearly K-beauty series.
+keywords:
+  - K-beauty
+  - Korean cosmetics
+  - functional cosmetics
+  - MFDS
+  - sunscreen
+  - open data
