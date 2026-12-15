@@ -1,0 +1,14 @@
+{
+  "title": "Mirrinote Data: Korean functional cosmetics",
+  "upload_type": "dataset",
+  "description": "<p>Open datasets on Korean functional cosmetics, aggregated by Mirrinote (https://mirrinote.com) from public records of Korea's Ministry of Food and Drug Safety (MFDS): 198,832 functional-cosmetic report records, collected 2026-12-01.</p><p>Files: reports and registered claims by year (2008-2026); yearly K-beauty series (sunscreen SPF50+ PA++++ share, product names containing PDRN or exosome); every 2026 sun-protection report with SPF, PA and reporting company.</p><p>A functional-cosmetic report means a product was reported to MFDS for a registered claim. It does not prove efficacy or safety. Counts of a word in a product name are not ingredient content.</p>",
+  "creators": [{"name": "Mirrinote"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["K-beauty", "Korean cosmetics", "functional cosmetics", "MFDS", "sunscreen", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://mirrinote.com", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://mirrinote.com/methodology/", "relation": "isDocumentedBy", "scheme": "url"}
+  ],
+  "language": "eng"
+}
